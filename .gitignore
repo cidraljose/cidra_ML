@@ -17,6 +17,9 @@ media/
 db.sqlite3
 local_settings.py
 
+# Local settings
+local_settings.py
+
 # Celery specific
 celerydb.sqlite
 celerybeat-schedule
