@@ -7,7 +7,7 @@ services:
     volumes:
       - .:/app
     environment:
-      - DJANGO_SECRET_KEY="${zifjyy)u-4m5qte8(r45l*finb8zc57-o-_d#^g7#&$p0mel90}"
+      - DJANGO_SECRET_KEY='zifjyy)u-4m5qte8(r45l*finb8zc57-o-_d#^g7#&p0mel90'
     ports:
       - "8000:8000"
 
@@ -18,6 +18,6 @@ services:
     volumes:
       - .:/app
     environment:
-      - DJANGO_SECRET_KEY="${zifjyy)u-4m5qte8(r45l*finb8zc57-o-_d#^g7#&$p0mel90}"
+      - DJANGO_SECRET_KEY='zifjyy)u-4m5qte8(r45l*finb8zc57-o-_d#^g7#&p0mel90'
     depends_on:
       - django # Celery worker might need access to Django's settings
