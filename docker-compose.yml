@@ -2,10 +2,12 @@ services:
   django:
     build: .
     container_name: cidra_ml_app
-    command: > 
+    command: >
       sh -c "python manage.py migrate && python manage.py runserver 0.0.0.0:8000"
     volumes:
       - .:/app
+    environment:
+      - DJANGO_SECRET_KEY=${zifjyy)u-4m5qte8(r45l*finb8zc57-o-_d#^g7#&$p0mel90}
     ports:
       - "8000:8000"
 
@@ -15,5 +17,7 @@ services:
     command: celery -A cidra_ML worker -l info -P solo
     volumes:
       - .:/app
+    environment:
+      - DJANGO_SECRET_KEY=${zifjyy)u-4m5qte8(r45l*finb8zc57-o-_d#^g7#&$p0mel90}
     depends_on:
       - django # Celery worker might need access to Django's settings
