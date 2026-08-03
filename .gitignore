@@ -26,3 +26,5 @@ celerybeat-schedule
 
 # Environment variables
 .env
+
+docker-compose.yml
